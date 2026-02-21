@@ -1,0 +1,2094 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VIKO WISATA TRANS</title>
+<link href="logo.png" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif;}
+body{background:#f5f7fa;}
+header{
+    background:rgba(255, 255, 255, 0.47);
+    padding:20px 50px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.05);
+}
+.logo{font-size:22px;font-weight:700;color:#007bff;}
+.tabs{
+    display:flex;
+    gap:20px;
+    margin-top:20px;
+}
+.tab-btn{
+    padding:10px 20px;
+    border-radius:30px;
+    cursor:pointer;
+    background:#e9f2ff;
+    color:#007bff;
+    font-weight:600;
+    border:none;
+}
+.tab-btn.active{
+    background:#007bff;
+    color:white;
+}
+.hero{
+    padding:40px 50px;
+    background:linear-gradient(135deg,#007bff,#00c6ff);
+    min-height:400px;
+}
+.form-box{
+    background:white;
+    padding:25px;
+    border-radius:15px;
+    margin-top:20px;
+}
+.form-row{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+}
+.form-box input, .form-box select{
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #ddd;
+    flex:1;
+}
+.btn-search{
+    background:#007bff;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    font-weight:600;
+    cursor:pointer;
+    margin-top:15px;
+    width:100%;
+}
+.hidden{display:none;}
+.radio-group{
+    margin-bottom:15px;
+}
+.radio-group label{
+    margin-right:20px;
+}
+
+/* ===== PROMO STYLE ===== */
+
+.promo-section{
+    background:white;
+    padding:40px;
+}
+
+.promo-grid{
+    display:grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap:25px;
+}
+
+.promo-card{
+    text-align:center;
+}
+
+.promo-card img{
+    width:100%;
+    border-radius:15px;
+}
+
+.promo-card h3{
+    margin:15px 0;
+    font-size:15px;
+}
+
+.promo-btn{
+    background:red;
+    color:white;
+    border:none;
+    padding:10px 25px;
+    border-radius:50px;
+    cursor:pointer;
+    font-weight:600;
+}
+</style>
+</head>
+<body>
+
+    
+
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PT VIKO WISATA TRANS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* ===== HEADER ===== */
+header{
+    width:100%;
+    background:#ffffff;
+    padding:18px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    box-shadow:0 2px 8px rgba(0,0,0,0.05);
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+/* ===== LOGO ===== */
+.logo{
+    font-size:26px;
+    font-weight:700;
+    color:#0d2c6c;
+}
+
+.logo span{
+    color:#f5a300;
+}
+
+/* ===== MENU ===== */
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:30px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#0d2c6c;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#f5a300;
+}
+
+/* ===== BUTTON ===== */
+.btn-header{
+    background:#f5a300;
+    color:#000;
+    padding:10px 22px;
+    border-radius:6px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-header:hover{
+    background:#d99100;
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+    nav ul{
+        display:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header class="header">
+    <div class="logo">
+        <a href="index.html">
+            <img src="logo.png" alt="Logo VIKO WISATA TRANS" height="125">
+        </a>
+    </div>
+
+    <div class="tabs">
+        <button class="tab-btn active" onclick="showTab('travel')">Tiket Travel</button>
+        <button class="tab-btn" onclick="showTab('promo')">Promo</button>
+
+    </div>
+
+    <!-- Button -->
+    <a href="https://wa.me/628976705232" class="btn-header" target="_blank">
+        PESAN SEKARANG
+    </a>
+</header>
+
+</body>
+</html>
+
+
+
+
+
+<div class="hero">
+
+    <!-- ================= TRAVEL FORM ================= -->
+<div id="travel" class="form-box">
+
+    <div class="form-row">
+        <select id="asal">
+            <option value="">Pilih Kota Asal</option>
+        </select>
+
+        <select id="tujuan">
+            <option value="">Pilih Kota Tujuan</option>
+        </select>
+
+        <input type="date" id="tanggal">
+        <input type="number" id="jumlah" placeholder="Jumlah Orang" min="1">
+        
+        <select>
+            <option>Kelas Ekonomi</option>
+            <option>Kelas Bisnis</option>
+            <option>Kelas VIP</option>
+        </select>
+    </div>
+
+    <h3 id="hargaText" style="margin-top:15px;color:#007bff;"></h3>
+    <h2 id="totalText" style="margin-top:5px;"></h2>
+
+    <button id="btnPesan" class="btn-search" onclick="hitungHarga()">Cek Harga</button>
+</div>
+
+<!-- ================= PROMO SECTION ================= -->
+<div id="promo" class="form-box hidden promo-section">
+
+    <div class="promo-grid">
+
+        <!-- PROMO 1 -->
+        <div class="promo-card">
+            <img src="cb.png" alt="Promo 1">
+            <h3>CIREBON - BANDUNG</h3>
+              <button class="promo-btn" onclick="pesanPromo(this)">
+        Pesan Sekarang
+    </button>
+</div>
+
+        <!-- PROMO 2 -->
+        <div class="promo-card">
+            <img src="tb.png" alt="Promo 2">
+            <h3>BANDUNG - SOEKARNO HATTA</h3>
+            <button class="promo-btn" onclick="pesanPromo(this)">
+        Pesan Sekarang
+    </button>   
+</div>
+
+        <!-- PROMO 3 -->
+        <div class="promo-card">
+            <img src="pc.png" alt="Promo 3">
+            <h3>PALEMBANG - TANGERANG
+            </h3>
+            <button class="promo-btn" onclick="pesanPromo(this)">
+        Pesan Sekarang
+    </button>
+</div>
+
+        <!-- PROMO 4 -->
+        <div class="promo-card">
+            <img src="pp.png" alt="Promo 4">
+            <h3>PALEMBANG - PEKANBARU</h3>
+            <button class="promo-btn"
+                onclick="pesanPromo('Travel Palembang ke Jakarta - Promo Spesial')">
+                Pesan Sekarang
+            </button>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+
+<script>
+
+// ================= DATA RUTE & HARGA =================
+const routes = {
+"Pekanbaru-Jambi":250000,
+"Pekanbaru-Palembang":450000,
+"Pekanbaru-Bandar Lampung":700000,
+"Pekanbaru-Cilegon":1100000,
+"Pekanbaru-Pandeglang":1150000,
+"Pekanbaru-Serang":1100000,
+"Pekanbaru-Tangerang":1050000,
+"Pekanbaru-Bandung":1100000,
+"Pekanbaru-Cirebon":1200000,
+"Pekanbaru-Indramayu":1200000,
+
+"Jambi-Pekanbaru":270000,
+"Jambi-Palembang":180000,
+"Jambi-Bandar Lampung":450000,
+"Jambi-Cilegon":800000,
+"Jambi-Pandeglang":800000,
+"Jambi-Serang":800000,
+"Jambi-Tangerang":800000,
+"Jambi-Bandung":900000,
+"Jambi-Indramayu":1000000,
+"Jambi-Cirebon":1000000,
+
+"Palembang-Jambi":180000,
+"Palembang-Pekanbaru":450000,
+"Palembang-Bandar Lampung":250000,
+"Palembang-Cilegon":550000,
+"Palembang-Pandeglang":550000,
+"Palembang-Serang":550000,
+"Palembang-Tangerang":550000,
+"Palembang-Bandung":600000,
+"Palembang-Indramayu":650000,
+"Palembang-Cirebon":650000,
+
+"Bandar Lampung-Palembang":250000,
+"Bandar Lampung-Jambi":450000,
+"Bandar Lampung-Pekanbaru":700000,
+"Bandar Lampung-Cilegon":400000,
+"Bandar Lampung-Pandeglang":400000,
+"Bandar Lampung-Serang":400000,
+"Bandar Lampung-Tangerang":400000,
+"Bandar Lampung-Bandung":500000,
+"Bandar Lampung-Indramayu":550000,
+"Bandar Lampung-Cirebon":550000,
+
+"Serang-Pekanbaru":980000,
+"Serang-Jambi":680000,
+"Serang-Palembang":500000,
+"Serang-Bandar Lampung":350000
+};
+
+// ================= AUTO ISI KOTA =================
+const kotaSet = new Set();
+for (let key in routes) {
+    let parts = key.split("-");
+    kotaSet.add(parts[0]);
+    kotaSet.add(parts[1]);
+}
+
+const asalSelect = document.getElementById("asal");
+const tujuanSelect = document.getElementById("tujuan");
+
+kotaSet.forEach(kota => {
+    asalSelect.innerHTML += `<option value="${kota}">${kota}</option>`;
+    tujuanSelect.innerHTML += `<option value="${kota}">${kota}</option>`;
+});
+
+// ================= HITUNG HARGA =================
+function hitungHarga(){
+    let asal = asalSelect.value;
+    let tujuan = tujuanSelect.value;
+    let jumlah = document.getElementById("jumlah").value;
+
+    let key = asal + "-" + tujuan;
+    let harga = routes[key];
+
+    if(!harga){
+        document.getElementById("hargaText").innerText = "Rute tidak tersedia";
+        document.getElementById("totalText").innerText = "";
+        return;
+    }
+
+    document.getElementById("hargaText").innerText =
+        "Harga per orang : Rp " + harga.toLocaleString("id-ID");
+
+    let total = harga * jumlah;
+
+    document.getElementById("totalText").innerText =
+        "Total Bayar : Rp " + total.toLocaleString("id-ID");
+}
+
+
+function hitungHarga(){
+    let asal = document.getElementById("asal").value;
+    let tujuan = document.getElementById("tujuan").value;
+    let jumlah = document.getElementById("jumlah").value;
+    let tanggal = document.getElementById("tanggal").value;
+
+    let key = asal + "-" + tujuan;
+    let harga = routes[key];
+
+    if(!harga){
+        document.getElementById("hargaText").innerText = "Rute tidak tersedia";
+        document.getElementById("totalText").innerText = "";
+        return;
+    }
+
+    document.getElementById("hargaText").innerText =
+        "Harga per orang : Rp " + harga.toLocaleString("id-ID");
+
+    let total = harga * jumlah;
+
+    document.getElementById("totalText").innerText =
+        "Total Bayar : Rp " + total.toLocaleString("id-ID");
+
+    // Ubah tombol jadi Pesan Sekarang
+    let btn = document.getElementById("btnPesan");
+    btn.innerText = "Pesan Sekarang";
+
+    // Format pesan WA
+    let pesan = 
+`Halo VIKO WISATA TRANS,
+
+Saya ingin memesan tiket travel:
+
+Kota Asal : ${asal}
+Kota Tujuan : ${tujuan}
+Tanggal : ${tanggal}
+Jumlah Penumpang : ${jumlah}
+Harga per Orang : Rp ${harga.toLocaleString("id-ID")}
+Total Bayar : Rp ${total.toLocaleString("id-ID")}
+
+Mohon konfirmasi ketersediaannya. Terima kasih.`;
+
+    let url = "https://wa.me/628976705232?text=" + encodeURIComponent(pesan);
+
+    btn.onclick = function(){
+        window.open(url, "_blank");
+    };
+}
+
+
+function showTab(tab) {
+    document.getElementById("travel").classList.add("hidden");
+    document.getElementById("promo").classList.add("hidden");
+
+    document.querySelectorAll(".tab-btn").forEach(btn => btn.classList.remove("active"));
+
+    document.getElementById(tab).classList.remove("hidden");
+
+    if(tab === "travel"){
+        document.querySelectorAll(".tab-btn")[0].classList.add("active");
+    } 
+    else if(tab === "airport"){
+        document.querySelectorAll(".tab-btn")[1].classList.add("active");
+    }
+    else{
+        document.querySelectorAll(".tab-btn")[2].classList.add("active");
+    }
+}
+
+function pesanPromo(button){
+
+    // Ambil judul promo dari H3 di dalam card
+    let card = button.parentElement;
+    let judulPromo = card.querySelector("h3").innerText;
+
+    let pesan = `Halo PT. VIKO WISATA TRANS,
+
+Saya ingin memesan promo berikut:
+
+${judulPromo}
+
+Mohon informasi jadwal dan ketersediaannya.
+Terima kasih.`;
+
+    let url = "https://wa.me/628976705232?text=" + encodeURIComponent(pesan);
+
+    window.open(url, "_blank");
+}
+</script>
+</script>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Layanan Kami</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icon -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* ===== SECTION ===== */
+.layanan{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.layanan h2{
+    font-size:40px;
+    font-weight:700;
+    color:#0d2c6c;
+    margin-bottom:50px;
+}
+
+/* ===== GRID ===== */
+.layanan-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+/* ===== CARD ===== */
+.card{
+    background:#fff;
+    padding:40px 25px;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card i{
+    font-size:45px;
+    color:#f5a300;
+    margin-bottom:20px;
+}
+
+.card h3{
+    font-size:22px;
+    color:#0d2c6c;
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:15px;
+    color:#555;
+    line-height:1.6;
+}
+
+/* ===== WHATSAPP FLOAT ===== */
+.whatsapp-float{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-size:30px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+    text-decoration:none;
+    transition:0.3s;
+}
+
+.whatsapp-float:hover{
+    transform:scale(1.1);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:992px){
+    .layanan-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .layanan-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mengapa Memilih Kami</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<!-- Font Awesome Icon -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #f3f4f6;
+}
+
+.section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 42px;
+    font-weight: 700;
+    color: #142c63;
+    margin-bottom: 60px;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #ffffff;
+    width: 320px;
+    padding: 40px 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card i {
+    font-size: 50px;
+    color: #f4a300;
+    margin-bottom: 25px;
+}
+
+.card h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #142c63;
+    margin-bottom: 15px;
+}
+
+.card p {
+    font-size: 16px;
+    color: #444;
+    line-height: 1.7;
+}
+</style>
+</head>
+
+<body>
+
+<section class="section">
+    <h2>Mengapa Memilih Kami?</h2>
+
+    <div class="card-container">
+        
+        <div class="card">
+            <i class="fas fa-car"></i>
+            <h3>Armada Terawat</h3>
+            <p>
+                Semua kendaraan kami, mulai dari Avanza hingga Big Bus,
+                selalu dalam kondisi prima dan bersih.
+            </p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-user-shield"></i>
+            <h3>Driver Profesional</h3>
+            <p>
+                Pengemudi kami berpengalaman, ramah,
+                dan memprioritaskan keselamatan Anda.
+            </p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-hand-holding-dollar"></i>
+            <h3>Harga Kompetitif</h3>
+            <p>
+                Dapatkan penawaran terbaik dengan pelayanan
+                berkualitas tanpa kompromi.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
+<section class="layanan">
+    <h2>Layanan Kami</h2>
+
+    <div class="layanan-grid">
+
+        <div class="card">
+            <i class="fas fa-route"></i>
+            <h3>Pariwisata</h3>
+            <p>Jelajahi destinasi impian Anda dengan nyaman bersama rombongan keluarga atau teman.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-plane-departure"></i>
+            <h3>Antar Jemput Bandara</h3>
+            <p>Layanan tepat waktu dan profesional untuk penjemputan dari dan ke bandara.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-car"></i>
+            <h3>Charter Mobil</h3>
+            <p>Sewa mobil dengan sopir untuk kebutuhan pribadi atau bisnis Anda.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-ring"></i>
+            <h3>Acara Wedding</h3>
+            <p>Hadirkan mobil pengantin yang elegan untuk momen spesial Anda.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-school"></i>
+            <h3>Acara Sekolah</h3>
+            <p>Transportasi aman dan terpercaya untuk kegiatan study tour atau acara sekolah lainnya.</p>
+        </div>
+
+        <div class="card">
+            <i class="fas fa-briefcase"></i>
+            <h3>Acara Kantor</h3>
+            <p>Menyediakan armada untuk perjalanan dinas, gathering, atau event perusahaan.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- Tombol WhatsApp -->
+<a href="https://wa.me/628976705232" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Armada Kendaraan Kami</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f4f6f9;
+}
+
+/* ===== SECTION ===== */
+.armada{
+    padding:80px 10%;
+    text-align:center;
+}
+
+.armada h2{
+    font-size:40px;
+    font-weight:700;
+    color:#0d2c6c;
+    margin-bottom:60px;
+}
+
+/* ===== GRID ===== */
+.armada-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+}
+
+/* ===== CARD ===== */
+.armada-card{
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 8px 25px rgba(0,0,0,0.08);
+    padding:25px;
+    text-align:left;
+    transition:0.3s;
+}
+
+.armada-card:hover{
+    transform:translateY(-8px);
+}
+
+.armada-card img{
+    width:100%;
+    height:170px;
+    object-fit:contain;
+    margin-bottom:15px;
+}
+
+.armada-card h3{
+    color:#0d2c6c;
+    margin-bottom:15px;
+}
+
+.armada-card ul{
+    list-style:none;
+    margin-bottom:20px;
+}
+
+.armada-card ul li{
+    font-size:14px;
+    margin-bottom:8px;
+    color:#555;
+}
+
+.armada-card ul li i{
+    color:#f5a300;
+    margin-right:6px;
+}
+
+/* ===== BUTTON ===== */
+.btn-wa{
+    display:block;
+    text-align:center;
+    background:#f5a300;
+    color:#000;
+    padding:10px;
+    border-radius:6px;
+    text-decoration:none;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn-wa:hover{
+    background:#d99100;
+}
+
+/* ===== FLOAT WHATSAPP ===== */
+.whatsapp-float{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    width:60px;
+    height:60px;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:#fff;
+    font-size:30px;
+    text-decoration:none;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:992px){
+    .armada-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+}
+
+@media(max-width:768px){
+    .armada-grid{
+        grid-template-columns:1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<section class="armada">
+    <h2>Armada Kendaraan Kami</h2>
+
+    <div class="armada-grid">
+
+        <!-- BIG BUS -->
+        <div class="armada-card">
+            <img src="bb.jpg" alt="Big Bus">
+            <h3>Big Bus</h3>
+            <ul>
+                <li><i class="fa fa-users"></i> Kapasitas: 45 - 59 Penumpang</li>
+                <li><i class="fa fa-couch"></i> Fasilitas: Karaoke, Full AC, Reclining Seat, TV, Audio, Bagasi Luas</li>
+                <li><i class="fa fa-star"></i> Opsi Tambahan: Kursi Leg Rest tersedia</li>
+            </ul>
+            <a href="https://wa.me/628976705232?text=Saya%20ingin%20booking%20Big%20Bus" target="_blank" class="btn-wa">Pesan via WhatsApp</a>
+        </div>
+
+        <!-- MEDIUM BUS -->
+        <div class="armada-card">
+            <img src="mb.jpg" alt="Medium Bus">
+            <h3>Medium Bus</h3>
+            <ul>
+                <li><i class="fa fa-users"></i> Kapasitas: 25 - 35 Penumpang</li>
+                <li><i class="fa fa-couch"></i> Fasilitas: Karaoke, Full AC, Reclining Seat, TV, Audio</li>
+                <li><i class="fa fa-check"></i> Cocok untuk rombongan sedang</li>
+            </ul>
+            <a href="https://wa.me/628976705232?text=Saya%20ingin%20booking%20Medium%20Bus" target="_blank" class="btn-wa">Pesan via WhatsApp</a>
+        </div>
+
+        <!-- ELF LONG -->
+        <div class="armada-card">
+            <img src="elfl.jpg" alt="ELF Long">
+            <h3>ELF Long</h3>
+            <ul>
+                <li><i class="fa fa-users"></i> Kapasitas: 15 - 19 Penumpang</li>
+                <li><i class="fa fa-couch"></i> Fasilitas: Karaoke, Full AC, Reclining Seat, Audio</li>
+                <li><i class="fa fa-check"></i> Ideal untuk grup kecil atau keluarga besar</li>
+            </ul>
+            <a href="https://wa.me/628976705232?text=Saya%20ingin%20booking%20ELF%20Long" target="_blank" class="btn-wa">Pesan via WhatsApp</a>
+        </div>
+
+        <!-- ELF SHORT -->
+        <div class="armada-card">
+            <img src="elfs.jpg" alt="ELF Short">
+            <h3>ELF Short</h3>
+            <ul>
+                <li><i class="fa fa-users"></i> Kapasitas: 10 - 14 Penumpang</li>
+                <li><i class="fa fa-couch"></i> Fasilitas: Full AC, Reclining Seat, Audio</li>
+                <li><i class="fa fa-check"></i> Lincah dan nyaman untuk perjalanan kota</li>
+            </ul>
+            <a href="https://wa.me/628976705232?text=Saya%20ingin%20booking%20ELF%20Short" target="_blank" class="btn-wa">Pesan via WhatsApp</a>
+        </div>
+
+        <!-- INNOVA -->
+        <div class="armada-card">
+            <img src="reborn.jpg" alt="Innova Reborn">
+            <h3>Innova Reborn</h3>
+            <ul>
+                <li><i class="fa fa-users"></i> Kapasitas: 5 - 7 Penumpang</li>
+                <li><i class="fa fa-couch"></i> Fasilitas: Full AC, Audio Premium</li>
+                <li><i class="fa fa-star"></i> Pilihan premium untuk keluarga atau bisnis</li>
+            </ul>
+            <a href="https://wa.me/628976705232?text=Saya%20ingin%20booking%20Innova%20Reborn" target="_blank" class="btn-wa">Pesan via WhatsApp</a>
+        </div>
+
+        <!-- AVANZA -->
+        <div class="armada-card">
+            <img src="avanza.jpg" alt="Avanza">
+            <h3>All New Avanza / Facelift</h3>
+            <ul>
+                <li><i class="fa fa-users"></i> Kapasitas: 5 - 7 Penumpang</li>
+                <li><i class="fa fa-couch"></i> Fasilitas: Full AC, Audio System</li>
+                <li><i class="fa fa-check"></i> Kendaraan andalan untuk berbagai keperluan</li>
+            </ul>
+            <a href="https://wa.me/628976705232?text=Saya%20ingin%20booking%20Avanza" target="_blank" class="btn-wa">Pesan via WhatsApp</a>
+        </div>
+
+    </div>
+</section>
+
+<!-- FLOAT WA -->
+<a href="https://wa.me/628976705232" class="whatsapp-float" target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Standart Class - PT VIKO WISATA TRANS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f1f6ff;
+}
+
+/* SECTION */
+.section{
+    padding:60px 5%;
+    text-align:center;
+}
+
+.section h1{
+    font-size:32px;
+    color:#0a2a66;
+}
+
+.section .subtitle{
+    margin-top:10px;
+    margin-bottom:50px;
+    color:#555;
+}
+
+/* CARD GRID */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+/* CARD */
+.card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:30px 20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+    position:relative;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(10,42,102,0.2);
+}
+
+/* BADGE */
+.badge{
+    background:#0a2a66;
+    color:#fff;
+    padding:6px 18px;
+    border-radius:20px;
+    font-size:12px;
+    display:inline-block;
+    margin-bottom:20px;
+}
+
+/* IMAGE */
+.card img{
+    width:100%;
+    max-height:170px;
+    object-fit:contain;
+    margin-bottom:20px;
+}
+
+/* TITLE */
+.card h3{
+    font-size:20px;
+    color:#0a2a66;
+    margin-bottom:15px;
+}
+
+/* FEATURES */
+.features{
+    display:flex;
+    justify-content:space-around;
+    font-size:13px;
+    color:#555;
+    margin-bottom:20px;
+}
+
+/* PRICE */
+.price-title{
+    font-size:14px;
+    color:#777;
+}
+
+.price{
+    font-size:18px;
+    font-weight:700;
+    color:#0a2a66;
+    margin-bottom:20px;
+}
+
+/* BUTTON */
+.btn-group{
+    display:flex;
+    gap:10px;
+}
+
+.btn-detail{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#0a2a66;
+    color:#fff;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.btn-wa{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#25D366;
+    color:#fff;
+    font-weight:600;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<section class="section">
+    <h1>Standart Class</h1>
+    <p class="subtitle">Performa Handal dengan Harga Terjangkau</p>
+
+    <div class="card-container">
+
+        <!-- INNOVA REBORN -->
+        <div class="card">
+            <div class="badge">INNOVA REBORN</div>
+            <img src="reborn.jpg">
+            <h3>INNOVA REBORN</h3>
+            <div class="features">
+                <div>6 Seat</div>
+                <div>Charging Port</div>
+                <div>Big Luggage</div>
+            </div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 800.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- KIJANG INNOVA -->
+        <div class="card">
+            <div class="badge">KIJANG INNOVA</div>
+            <img src="kj.jpg">
+            <h3>KIJANG INNOVA</h3>
+            <div class="features">
+                <div>6 Seat</div>
+                <div>Charging Port</div>
+                <div>Big Luggage</div>
+            </div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 700.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- NEW AVANZA -->
+        <div class="card">
+            <div class="badge">NEW AVANZA</div>
+            <img src="avanza.jpg">
+            <h3>NEW AVANZA</h3>
+            <div class="features">
+                <div>6 Seat</div>
+                <div>Charging Port</div>
+                <div>Medium Luggage</div>
+            </div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 700.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Class - PT VIKO WISATA TRANS</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #f1f6ff;
+}
+
+/* SECTION */
+.section {
+    padding: 60px 5%;
+    text-align: center;
+}
+
+.section h1 {
+    font-size: 32px;
+    color: #0a2a66;
+}
+
+.section p {
+    color: #555;
+    margin-top: 10px;
+    margin-bottom: 50px;
+}
+
+/* CARD CONTAINER */
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+/* CARD */
+.card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 30px 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+/* BADGE */
+.badge {
+    background: #0a2a66;
+    color: #fff;
+    display: inline-block;
+    padding: 6px 18px;
+    border-radius: 20px;
+    font-size: 12px;
+    margin-bottom: 20px;
+}
+
+/* IMAGE */
+.card img {
+    width: 100%;
+    max-height: 160px;
+    object-fit: contain;
+    margin-bottom: 20px;
+}
+
+/* TITLE */
+.card h3 {
+    font-size: 20px;
+    color: #0a2a66;
+    margin-bottom: 15px;
+}
+
+/* FEATURES */
+.features {
+    display: flex;
+    justify-content: space-around;
+    font-size: 13px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* PRICE */
+.price-title {
+    color: #777;
+    font-size: 14px;
+}
+
+.price {
+    color: #0a2a66;
+    font-weight: 700;
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+.btn-group {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-detail {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #0a2a66;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.btn-wa {
+    flex: 1;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    background: #25D366;
+    color: #fff;
+    cursor: pointer;
+    font-weight: 600;
+}
+</style>
+</head>
+<body>
+
+<section class="section">
+    <h1>Premium Class</h1>
+    <p>Kenyamanan & Kemewahan di Setiap Perjalanan</p>
+
+    <div class="card-container">
+
+
+        <!-- FORTUNER -->
+        <div class="card">
+            <div class="badge">FORTUNER</div>
+            <img src="gr.jpg">
+            <h3>FORTUNER GR</h3>
+            <div class="features">
+                <div>6 Seat</div>
+                <div>Charging Port</div>
+                <div>Big Luggage</div>
+            </div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 1.500.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="gr.jpg" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- ZENIX -->
+        <div class="card">
+            <div class="badge">ZENIX Q</div>
+            <img src="zeniez.jpg">
+            <h3>ZENIX Q</h3>
+            <div class="features">
+                <div>6 Captain Seat</div>
+                <div>Charging Port</div>
+                <div>Big Luggage</div>
+            </div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 1.500.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- PAJERO -->
+        <div class="card">
+            <div class="badge">PAJERO</div>
+            <img src="pajero.jpg">
+            <h3>PAJERO</h3>
+            <div class="features">
+                <div>6 Seat</div>
+                <div>Charging Port</div>
+                <div>Big Luggage</div>
+            </div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 1.700.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html> 
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MPV Class - PT VIKO WISATA TRANS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f1f6ff;
+}
+
+/* SECTION */
+.section{
+    padding:60px 5%;
+    text-align:center;
+}
+
+.section h1{
+    font-size:32px;
+    color:#0a2a66;
+}
+
+.section .subtitle{
+    margin-top:10px;
+    margin-bottom:50px;
+    color:#555;
+}
+
+/* GRID */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:30px;
+}
+
+/* CARD */
+.card{
+    background:#ffffff;
+    border-radius:20px;
+    padding:30px 20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(10,42,102,0.2);
+}
+
+/* BADGE */
+.badge{
+    background:#0a2a66;
+    color:#fff;
+    padding:6px 18px;
+    border-radius:20px;
+    font-size:12px;
+    display:inline-block;
+    margin-bottom:20px;
+}
+
+/* IMAGE */
+.card img{
+    width:100%;
+    max-height:170px;
+    object-fit:contain;
+    margin-bottom:20px;
+}
+
+/* TITLE */
+.card h3{
+    font-size:20px;
+    color:#0a2a66;
+    margin-bottom:15px;
+}
+
+/* FEATURES */
+.features{
+    display:flex;
+    justify-content:space-around;
+    font-size:13px;
+    color:#555;
+    margin-bottom:20px;
+}
+
+/* PRICE */
+.price-title{
+    font-size:14px;
+    color:#777;
+}
+
+.price{
+    font-size:18px;
+    font-weight:700;
+    color:#0a2a66;
+    margin-bottom:20px;
+}
+
+/* BUTTON */
+.btn-group{
+    display:flex;
+    gap:10px;
+}
+
+.btn-detail{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#0a2a66;
+    color:#fff;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.btn-wa{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#25D366;
+    color:#fff;
+    font-weight:600;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<section class="section">
+    <h1>MPV Class</h1>
+    <p class="subtitle">Lebih Luas, Lebih Nyaman untuk Keluarga Atau Rombongan</p>
+
+    <div class="card-container">
+
+
+        <!-- HIACE COMMUTER -->
+        <div class="card">
+            <div class="badge">HIACE COMMUTER</div>
+            <img src="commuter.jpg">
+            <h3>HIACE COMMUTER</h3>
+            <div class="features">
+                <div>13 Reclining Seat</div>
+                <div>USB Charger</div>
+                <div>Medium Luggage</div>
+            </div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 1.000.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- PREMIO LUXURY -->
+        <div class="card">
+            <div class="badge">PREMIO LUXURY</div>
+            <img src="premio.jpg">
+            <h3>PREMIO LUXURY</h3>
+            <div class="features">
+                <div>10 Exclusive Seat</div>
+                <div>USB Charger</div>
+                <div>Large Luggage</div>
+            </div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 2.750.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- HIACE PREMIO -->
+        <div class="card">
+            <div class="badge">HIACE PREMIO</div>
+            <img src="premio.jpg">
+            <h3>HIACE PREMIO</h3>
+            <div class="features">
+                <div>14 Reclining Seat</div>
+                <div>USB Charger</div>
+                <div>Medium Luggage</div>
+            </div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 1.500.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BUS Class - PT VIKO WISATA TRANS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f1f6ff;
+}
+
+/* SECTION */
+.section{
+    padding:60px 5%;
+    text-align:center;
+}
+
+.section h1{
+    font-size:32px;
+    color:#0a2a66;
+}
+
+.section .subtitle{
+    margin-top:10px;
+    margin-bottom:50px;
+    color:#555;
+}
+
+/* GRID */
+.card-container{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+/* CARD */
+.card{
+    background:#ffffff;
+    width:320px;
+    border-radius:20px;
+    padding:30px 20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 15px 35px rgba(10,42,102,0.2);
+}
+
+/* BADGE */
+.badge{
+    background:#0a2a66;
+    color:#fff;
+    padding:6px 18px;
+    border-radius:20px;
+    font-size:12px;
+    display:inline-block;
+    margin-bottom:20px;
+}
+
+/* IMAGE */
+.card img{
+    width:100%;
+    max-height:170px;
+    object-fit:contain;
+    margin-bottom:20px;
+}
+
+/* TITLE */
+.card h3{
+    font-size:20px;
+    color:#0a2a66;
+    margin-bottom:15px;
+}
+
+/* SEAT INFO */
+.seat{
+    font-size:14px;
+    color:#555;
+    margin-bottom:15px;
+}
+
+/* PRICE */
+.price-title{
+    font-size:14px;
+    color:#777;
+}
+
+.price{
+    font-size:18px;
+    font-weight:700;
+    color:#0a2a66;
+    margin-bottom:20px;
+}
+
+/* BUTTON */
+.btn-group{
+    display:flex;
+    gap:10px;
+}
+
+.btn-detail{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#0a2a66;
+    color:#fff;
+    font-weight:600;
+    cursor:pointer;
+}
+
+.btn-wa{
+    flex:1;
+    padding:10px;
+    border:none;
+    border-radius:10px;
+    background:#25D366;
+    color:#fff;
+    font-weight:600;
+    cursor:pointer;
+}
+</style>
+</head>
+<body>
+
+<section class="section">
+    <h1>BUS Class</h1>
+    <p class="subtitle">Perjalanan Rombongan Tanpa Ribet</p>
+
+    <div class="card-container">
+
+        <!-- MEDIUM BUS -->
+        <div class="card">
+            <div class="badge">MEDIUM BUS</div>
+            <img src="mb.jpg">
+            <h3>MEDIUM BUS</h3>
+            <div class="seat">30 / 33 / 35 Seat</div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 1.750.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+        <!-- BIG BUS -->
+        <div class="card">
+            <div class="badge">BIG BUS</div>
+            <img src="bb.jpg">
+            <h3>BIG BUS</h3>
+            <div class="seat">48 / 50 Seat</div>
+            <div class="price-title">Mulai dari</div>
+            <div class="price">Rp 2.500.000 / 12 Jam</div>
+            <div class="btn-group">
+                <button class="btn-detail">Detail</button>
+                <a href="https://wa.me/628976705232" target="_blank" style="flex:1;">
+                    <button class="btn-wa">WhatsApp</button>
+                </a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Footer VIKO WISATA TRANS</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body{
+    margin:0;
+    font-family:'Poppins', sans-serif;
+}
+
+.footer{
+    background:#0f2d69;
+    color:white;
+    padding:50px 10%;
+}
+
+.footer-container{
+    display:flex;
+    justify-content:space-between;
+    flex-wrap:wrap;
+    gap:40px;
+}
+
+.footer-box{
+    flex:1;
+    min-width:250px;
+}
+
+.footer h2{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.footer h2 span{
+    color:#ffb400;
+}
+
+.footer p{
+    line-height:1.8;
+    font-size:14px;
+}
+
+.footer h3{
+    color:#ffb400;
+    margin-bottom:15px;
+}
+
+.footer ul{
+    list-style:none;
+    padding:0;
+}
+
+.footer ul li{
+    margin-bottom:10px;
+    font-size:14px;
+}
+
+.footer ul li i{
+    color:#ffb400;
+    margin-right:8px;
+}
+
+.counter-box{
+    background:#e5e5e5;
+    color:#333;
+    padding:15px;
+    text-align:center;
+    border-radius:5px;
+    width:150px;
+    margin-top:10px;
+}
+
+.counter-box h4{
+    margin:0;
+    font-size:14px;
+}
+
+.counter-box p{
+    margin:5px 0 0;
+    font-weight:bold;
+    font-size:16px;
+}
+</style>
+</head>
+
+<body>
+
+
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Partner & Aplikasi</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #d9e2ef;
+}
+
+/* ===== PARTNER ===== */
+.partner-section {
+    text-align: center;
+    padding: 60px 20px 40px;
+}
+
+.partner-section h2 {
+    font-size: 28px;
+    font-weight: 600;
+    margin-bottom: 40px;
+}
+
+.partner-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.partner-logos img {
+    height: 40px;
+    opacity: 0.8;
+    transition: 0.3s;
+}
+
+.partner-logos img:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+/* ===== APLIKASI ===== */
+.app-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 60px 10%;
+    flex-wrap: wrap;
+}
+
+.app-text {
+    max-width: 600px;
+}
+
+.app-text h3 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #1f3b64;
+    line-height: 1.3;
+}
+
+.app-text span {
+    font-weight: 400;
+}
+
+.app-download {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.qr img {
+    width: 120px;
+    border-radius: 8px;
+}
+
+.store-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.store-buttons img {
+    height: 45px;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media(max-width: 900px) {
+    .app-section {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .app-download {
+        justify-content: center;
+    }
+}
+</style>
+</head>
+<body>
+
+<!-- ===== PARTNER KAMI ===== -->
+<section class="partner-section">
+    <h2>Partner Kami</h2>
+
+    <div class="partner-logos">
+        <!-- Ganti src dengan logo asli -->
+        <img src="traveloka.png" alt="Traveloka">
+        <img src="tiket.png" alt="RedBus">
+    </div>
+</section>
+
+
+<!-- ===== APLIKASI SECTION ===== -->
+<section class="app-section">
+
+    <div class="app-text">
+        <h3>
+            Aplikasi Baraya <br>
+            <span>tersedia di Android & iOS,</span><br>
+            unduh sekarang
+        </h3>
+    </div>
+
+    <div class="app-download">
+
+        <div class="qr">
+            <!-- Ganti dengan QR asli -->
+            <img src="qr.png" alt="QR Code">
+        </div>
+
+        <div class="store-buttons">
+            <img src="gp.png" alt="Google Play">
+        </div>
+
+    </div>
+
+</section>
+
+</body>
+</html>
+
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Tentang -->
+        <div class="footer-box">
+            <h2>PT VIKO WISATA TRANS <span>TRANS</span></h2>
+            <p>
+                PT VIKO WISATA TRANS adalah mitra perjalanan terpercaya Anda 
+                yang menyediakan layanan transportasi berkualitas untuk berbagai 
+                kebutuhan di Pekanbaru, Jambi, Palembang, dan seluruh wilayah Sumatera.
+            </p>
+        </div>
+
+        <!-- Hubungi Kami -->
+        <div class="footer-box">
+            <h3>Hubungi Kami</h3>
+            <ul>
+                <li>📍 Alamat : Pekanbaru - Riau</li>
+                <li>📞 0897-6705-232</li>
+                <li>💬 WhatsApp : 0897-6705-232</li>
+                <li>✉️ Email : ptvikowisatatrans@gmail.com</li>
+            </ul>
+        </div>
+
+
+    </div>
+</footer>
+
+</body>
+</html>
